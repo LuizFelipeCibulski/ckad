@@ -1,0 +1,2 @@
+#Get information about the pod, including details about potential issues (e.g. pod hasn't started)
+k describe po 

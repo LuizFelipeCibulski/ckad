@@ -1,0 +1,2 @@
+#View the YAML of this deployment
+k get deployment nginx -o yaml

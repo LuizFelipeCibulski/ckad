@@ -1,0 +1,19 @@
+#Create a Pod with two containers, both with image busybox and command "echo hello; sleep 3600". Connect to the second container and run 'ls'
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    run: multi
+  name: multi
+spec:
+  containers:
+  - image: busybox
+    name: busybox1
+    command: ["sh", "-c", "echo hello; sleep 3600"]
+    resources: {}
+  - image: busybox
+    name: busybox2 
+    command: ["sh", "-c", "echo hello; sleep 3600"]
+  dnsPolicy: ClusterFirst
+  restartPolicy: Always
+status: {}

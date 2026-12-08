@@ -1,0 +1,3 @@
+#Convert the ClusterIP to NodePort for the same service and find the NodePort port. Hit service using Node's IP. Delete the service and the pod at the end.
+k edit svc nginx 
+curl 10.15.100.70:30991

@@ -1,0 +1,3 @@
+#Delete the deployment and the horizontal pod autoscaler you created
+k get hpa 
+k delete hpa nginx

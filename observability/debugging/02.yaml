@@ -1,0 +1,3 @@
+#Create a busybox pod that runs 'notexist'. Determine if there's an error (of course there is), see it. In the end, delete the pod forcefully with a 0 grace period
+k run busybox --image=busybox --command -- notexist
+k delete po busybox --grace-period=0  

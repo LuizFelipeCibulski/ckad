@@ -1,0 +1,2 @@
+#Do the same, but have the pod deleted automatically when it's completed
+kubectl run busybox --image=busybox -it --rm --restart=Never -- /bin/sh -c 'echo hello world'

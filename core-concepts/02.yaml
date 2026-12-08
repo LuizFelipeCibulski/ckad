@@ -1,0 +1,10 @@
+#Create the pod that was just described using YAML
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx
+  namespace: mynamespace
+spec:
+  containers:
+  - name: nginx
+    image: nginx

@@ -1,0 +1,4 @@
+#Create a busybox pod that runs 'ls /notexist'. Determine if there's an error (of course there is), see it. In the end, delete the pod
+k run busybox --image=busybox --command  -- ls /notexist
+k logs busybox
+k delete po busybox

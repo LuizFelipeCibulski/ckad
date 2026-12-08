@@ -1,0 +1,2 @@
+#Uninstall a Helm release
+helm uninstall myhelm

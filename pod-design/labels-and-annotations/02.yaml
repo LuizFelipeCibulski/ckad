@@ -1,0 +1,3 @@
+#Show all labels of the pods
+k get po --show-labels
+

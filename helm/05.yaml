@@ -1,0 +1,3 @@
+#Upgrading a Helm chart
+helm upgrade myhelm
+helm upgrade -f myvalues.yaml -f override.yaml redis ./redis

@@ -1,0 +1,15 @@
+#Create a pod that will be placed on node controlplane. Use nodeSelector and tolerations.
+#node-role.kubernetes.io/control-plane:NoSchedule
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx-control
+spec:
+  containers:
+  - name: nginx-control
+    image: nginx
+    imagePullPolicy: IfNotPresent
+  tolerations:
+  - key: "node-role.kubernetes.io/control-plane"
+    operator: "Exists"
+    effect: "NoSchedule"

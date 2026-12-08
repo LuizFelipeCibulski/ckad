@@ -1,0 +1,2 @@
+#View the YAML of the replica set that was created by this deployment
+k get replicaset nginx-7bf8fb65b9 -o yaml

@@ -1,0 +1,2 @@
+#Return the deployment to the second revision (number 3) and verify the image is nginx:1.19.8
+kubectl rollout undo deploy nginx --to-revision=3

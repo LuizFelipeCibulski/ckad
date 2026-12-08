@@ -1,0 +1,7 @@
+#Create the same cron job again, and watch the status. Once it ran, check which job ran by the created cron job. Check the log, and delete the cron job
+kubectl create cronjob my-job --image=busybox --schedule="*/1 * * * *" -- sh -c 'date; echo Hello from the Kubernetes cluster'
+k get po -w
+k get job
+k logs my-job-29939917-nvq2h 
+k delete cronjob my-job
+

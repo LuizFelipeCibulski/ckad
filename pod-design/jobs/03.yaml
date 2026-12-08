@@ -1,0 +1,2 @@
+#Create a job with the image busybox that executes the command 'echo hello;sleep 30;echo world'
+k create job echo --image=busybox -- /bin/sh -c 'echo hello;sleep 30;echo world'

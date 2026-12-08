@@ -1,0 +1,2 @@
+#Pause the rollout of the deployment
+k rollout pause deployment nginx

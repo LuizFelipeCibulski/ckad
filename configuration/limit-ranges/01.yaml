@@ -1,0 +1,17 @@
+#Create a namespace named limitrange with a LimitRange that limits pod memory to a max of 500Mi and min of 100Mi
+
+
+#k create ns limitrange
+
+apiVersion: v1
+kind: LimitRange
+metadata:
+  name: men-resource-constraint
+  namespace: limitrange
+spec:
+  limits:
+  - max: # max and min define the limit range
+      memory: "500Mi"
+    min:
+      memory: "100Mi"
+    type: Container

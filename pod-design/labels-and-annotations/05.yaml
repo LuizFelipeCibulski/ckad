@@ -1,0 +1,2 @@
+#Get only the 'app=v2' pods
+k get po -l app=v2

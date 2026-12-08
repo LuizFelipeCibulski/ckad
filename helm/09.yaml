@@ -1,0 +1,2 @@
+#Write the contents of the values.yaml file of the bitnami/node chart to standard output
+helm show values bitnami/node

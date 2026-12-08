@@ -1,0 +1,2 @@
+#Create a new serviceaccount called 'myuser'
+k create sa myuser

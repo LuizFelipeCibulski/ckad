@@ -1,0 +1,3 @@
+#Autoscale the deployment, pods between 5 and 10, targeting CPU utilization at 80%
+kubectl autoscale deployment nginx --min=5 --max=10 --cpu=80%
+

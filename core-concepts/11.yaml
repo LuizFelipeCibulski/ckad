@@ -1,0 +1,3 @@
+#Get pod's YAML
+k get po -o yaml
+

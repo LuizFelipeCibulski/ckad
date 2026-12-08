@@ -1,0 +1,3 @@
+#Download a Helm chart from a repository
+helm pull [chart URL | repo/chartname] [...] [flags] ## this would download a helm, not install 
+helm pull --untar [rep/chartname] # untar the chart after downloading it  

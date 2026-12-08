@@ -1,0 +1,4 @@
+#Remove these pods to have a clean state in your cluster
+k delete po nginx1
+k delete po nginx2
+k delete po nginx3

@@ -1,0 +1,6 @@
+#Using Helm repo
+helm repo *
+helm repo list
+helm repo add
+helm repo remove
+helm repo update

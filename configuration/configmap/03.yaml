@@ -1,0 +1,3 @@
+#Create and display a configmap from a file
+echo -e "foo3=lili\nfoo4=lele" > config.txt
+k create cm configfromfile --from-file=config.txt

@@ -1,0 +1,2 @@
+#Create the CRD resource in the K8S API
+kubectl apply -f operator-crd.yml

@@ -1,0 +1,2 @@
+#Get pod logs
+k logs po

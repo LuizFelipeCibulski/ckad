@@ -1,0 +1,22 @@
+#Create a busybox pod with command 'sleep 3600', save it on pod.yaml. Mount the PersistentVolumeClaim to '/etc/foo'. Connect to the 'busybox' pod, and copy the '/etc/passwd' file to '/etc/foo/passwd'
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    run: busyboxdir
+  name: busyboxdir
+spec:
+  containers:
+    - command:
+      - sh
+      - -c
+      - sleep 3600
+      image: busybox
+      name: busyboxdir
+      volumeMounts:
+        - mountPath: /etc/foo
+          name: share
+  volumes:
+    - name: share
+      persistentVolumeClaim:
+        claimName: mypvc

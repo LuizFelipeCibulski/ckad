@@ -1,0 +1,2 @@
+#Get pods on all namespaces
+k get po -A

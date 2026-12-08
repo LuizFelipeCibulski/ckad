@@ -1,0 +1,2 @@
+#Create a job from cronjob.
+kubectl create job --from=cronjob/sample-cron-job sample-job

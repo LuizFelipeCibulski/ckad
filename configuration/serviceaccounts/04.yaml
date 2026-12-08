@@ -1,0 +1,2 @@
+#Generate an API token for the service account 'myuser'
+k create token myuser

@@ -1,0 +1,40 @@
+#Create busybox pod with two containers, each one will have the image busybox and will run the 'sleep 3600' command. Make both containers mount an emptyDir at '/etc/foo'. Connect to the second busybox, write the first column of '/etc/passwd' file to '/etc/foo/passwd'. Connect to the first busybox and write '/etc/foo/passwd' file to standard output. Delete pod.
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: multi
+  name: multi
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: multi
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: multi
+    spec:
+      containers:
+      - image: busybox
+        name: busybox
+        command: ['sh', '-c', 'sleep 3600']
+        volumeMounts:
+          - mountPath: /etc/foo
+            name: share
+      - image: busybox
+        name: busybox2
+        command: ['sh', '-c', 'sleep 3600']
+        volumeMounts:
+          - mountPath: /etc/foo
+            name: share
+      volumes:
+        - name: share
+          emptyDir:
+            sizeLimit: 500Mi
+status: {}
+
+# k exec -it multi -c busybox2 -- awk -F: '{ print $1 }' > /etc/foo/passwd
+# k exec -it multi -c busybox -- cat /etc/foo/busybox

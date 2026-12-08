@@ -1,0 +1,3 @@
+#Update the image to nginx:1.19.9 and check that there's nothing going on, since we paused the rollout
+k set image deployment/nginx nginx=nginx:1.19.9
+

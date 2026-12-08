@@ -1,0 +1,2 @@
+#Display its values
+k get cm config -o yaml

@@ -1,0 +1,2 @@
+#Delete the job
+k delete job echo

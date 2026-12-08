@@ -1,0 +1,3 @@
+#See the status of the job, describe it and see the logs
+k describe job echo
+kubectl logs job/busybox

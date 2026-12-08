@@ -1,0 +1,5 @@
+#Resume the rollout and check that the nginx:1.19.9 image has been applied
+k set image deployment/nginx nginx=nginx:1.19.9
+k rollout status deployment nginx
+Waiting for deployment "nginx" rollout to finish: 0 out of 5 new replicas have been updated...
+kubectl rollout history deploy nginx --revision=6

@@ -1,0 +1,3 @@
+#Add the Bitnami repo at https://charts.bitnami.com/bitnami to Helm
+
+helm repo add bitnami https://charts.bitnami.com/bitnami 

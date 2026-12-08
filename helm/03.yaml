@@ -1,0 +1,3 @@
+#Find pending Helm deployments on all namespaces
+helm list --pending -A
+

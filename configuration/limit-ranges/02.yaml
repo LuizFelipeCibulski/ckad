@@ -1,0 +1,2 @@
+#Describe the namespace limitrange
+ k describe limitrange -n limitrange

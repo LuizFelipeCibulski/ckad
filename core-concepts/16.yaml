@@ -1,0 +1,2 @@
+#Create a busybox pod that echoes 'hello world' and then exits
+k run echo --image=busybox -- echo 'hello world'

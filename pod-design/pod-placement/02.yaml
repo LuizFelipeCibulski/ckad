@@ -1,0 +1,11 @@
+#Create a pod that will be placed on node node01 using nodeName
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nodename
+spec:
+  nodeName: node01
+  containers:
+  - name: nginx
+    image: nginx
+    imagePullPolicy: IfNotPresent

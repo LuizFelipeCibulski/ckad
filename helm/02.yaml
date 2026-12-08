@@ -1,0 +1,3 @@
+#Running a Helm chart
+helm install -f myvalues.yaml myredis ./redis
+

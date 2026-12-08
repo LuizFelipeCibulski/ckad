@@ -1,0 +1,2 @@
+#See all the service accounts of the cluster in all namespaces
+k get sa -A

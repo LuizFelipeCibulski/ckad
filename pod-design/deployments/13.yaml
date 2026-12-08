@@ -1,0 +1,2 @@
+#Scale the deployment to 5 replicas
+k scale deployment nginx --replicas=5

@@ -1,0 +1,2 @@
+#Undo the latest rollout and verify that new pods have the old image (nginx:1.18.0)
+k rollout undo deployment/nginx --to-revision=2

@@ -1,0 +1,15 @@
+#Taint a node with key tier and value frontend with the effect NoSchedule. Then, create a pod that tolerates this taint.
+#kubectl taint nodes k8sprepworker01 key1=value1:NoSchedule
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+    imagePullPolicy: IfNotPresent
+  tolerations:
+  - key: "key1"
+    operator: "Exists"
+    effect: "NoSchedule"

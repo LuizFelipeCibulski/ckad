@@ -1,0 +1,2 @@
+#If pod crashed and restarted, get logs about the previous instance
+kubectl logs nginx --previous

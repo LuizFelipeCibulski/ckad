@@ -1,0 +1,3 @@
+#Verify that something's wrong with the rollout
+k rollout status deployment nginx
+

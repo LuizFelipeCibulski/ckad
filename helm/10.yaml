@@ -1,0 +1,3 @@
+#Install the bitnami/node chart setting the number of replicas to 5
+helm show values bitnami/node > nodevalues.yaml #(change replicas to 5)
+helm install -f nodevalues.yaml node bitnami/node

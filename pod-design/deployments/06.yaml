@@ -1,0 +1,2 @@
+#Update the nginx image to nginx:1.19.8
+k set image deployment/nginx nginx=nginx:1.19.8

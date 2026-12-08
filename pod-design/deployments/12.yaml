@@ -1,0 +1,3 @@
+#Check the details of the fourth revision (number 4)
+k rollout history deployment nginx --revision=4
+

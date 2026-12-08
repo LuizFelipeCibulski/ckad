@@ -1,0 +1,22 @@
+#Create a second pod which is identical with the one you just created (you can easily do it by changing the 'name' property on pod.yaml). Connect to it and verify that '/etc/foo' contains the 'passwd' file. Delete pods to cleanup. Note: If you can't see the file from the second pod, can you figure out why? What would you do to fix that?
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    run: busyboxdir2
+  name: busyboxdir2
+spec:
+  containers:
+    - command:
+      - sh
+      - -c
+      - sleep 3600
+      image: busybox
+      name: busyboxdir2
+      volumeMounts:
+        - mountPath: /etc/foo
+          name: share
+  volumes:
+    - name: share
+      persistentVolumeClaim:
+        claimName: mypvc

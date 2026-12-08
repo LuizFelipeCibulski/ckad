@@ -1,0 +1,2 @@
+#Get the label 'app' for the pods (show a column with APP labels)
+k get po -L app

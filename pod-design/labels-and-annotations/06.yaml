@@ -1,0 +1,2 @@
+#Get 'app=v2' and not 'tier=frontend' pods
+kubectl get po -l app=v2,tier!=frontend

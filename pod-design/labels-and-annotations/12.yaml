@@ -1,0 +1,4 @@
+#Remove the annotations for these three pods
+k annotate po nginx1 nginx2 nginx3 description-
+k annotate po nginx1 nginx2 nginx3 owner-
+

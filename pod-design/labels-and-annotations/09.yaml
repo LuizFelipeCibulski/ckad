@@ -1,0 +1,2 @@
+#Remove the 'app' label from the pods we created before
+kubectl label po nginx1 nginx2 nginx3 app-

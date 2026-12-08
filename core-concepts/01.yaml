@@ -1,0 +1,16 @@
+#Create a namespace called 'mynamespace' and a pod with image nginx called nginx on this namespace
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: mynamespace
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx
+  namespace: mynamespace
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+

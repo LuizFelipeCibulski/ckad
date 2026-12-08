@@ -1,0 +1,2 @@
+#Add an annotation 'owner: marketing' to all pods having 'app=v2' label
+kubectl annotate po -l "app=v2" owner=marketing

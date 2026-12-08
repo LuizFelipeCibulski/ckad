@@ -1,0 +1,3 @@
+#Create and display a configmap from a file, giving the key 'special'
+echo -e "var3=val3\nvar4=val4" > config4.txt
+k create cm config4 --from-file=special=config4.txt

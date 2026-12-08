@@ -1,0 +1,2 @@
+#Wait till it's done, get the output
+ kubectl logs job/pi

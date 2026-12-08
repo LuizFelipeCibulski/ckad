@@ -1,0 +1,2 @@
+#Check the annotations for pod nginx1
+k annotate pod nginx1 --list

@@ -1,0 +1,3 @@
+#Create and display a configmap from a .env file
+echo -e "var1=val1\n# this is a comment\n\nvar2=val2\n#anothercomment" > config.env
+k create cm env --from-file=config.env

@@ -1,0 +1,3 @@
+#Create a busybox pod with 'sleep 3600' as arguments. Copy '/etc/passwd' from the pod to your local folder
+k run busybox --image=busybox --command -- sh -c 'sleep 3600'
+k cp busybox:/etc/passwd passwd

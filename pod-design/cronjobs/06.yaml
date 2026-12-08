@@ -1,0 +1,29 @@
+#Keep only the last 2 successful and 1 failed runs of a CronJob
+
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: my-job
+spec:
+  startingDeadlineSeconds: 17
+  successfulJobsHistoryLimit: 2
+  failedJobsHistoryLimit: 1
+  jobTemplate:
+    metadata:
+      name: my-job
+    spec:
+      activeDeadlineSeconds: 12
+      template:
+        metadata: {}
+        spec:
+          containers:
+          - command:
+            - sh
+            - -c
+            - date; echo Hello from the Kubernetes cluster
+            image: busybox
+            name: my-job
+            resources: {}
+          restartPolicy: OnFailure
+  schedule: '*/1 * * * *'
+status: {}

@@ -1,0 +1,20 @@
+#Create a configMap 'cmvolume' with values 'var8=val8', 'var9=val9'. Load this as a volume inside an nginx pod on path '/etc/lala'. Create the pod and 'ls' into the '/etc/lala' directory.
+#k create cm cmvolume --from-literal=var8=val8 --from-literal=car9=val9
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    run: nginx
+  name: nginx
+spec:
+  containers:
+  - image: nginx
+    name: nginx
+    volumeMounts:
+      - name: config-vol
+        mountPath: /etc/lala
+  volumes:
+    - name: config-vol
+      configMap:
+        name: cmvolume
+

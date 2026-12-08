@@ -1,0 +1,4 @@
+#Change the labels of pod 'nginx2' to be app=v2
+k label po nginx2 app=v2 --overwrite
+ou 
+k edit po nginx2

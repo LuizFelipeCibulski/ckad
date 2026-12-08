@@ -1,0 +1,9 @@
+#Create custom object from the CRD
+apiVersion: "stable.example.com/v1"
+kind: Operator
+metadata:
+  name: operator-smaple
+spec:
+  email: "operator-sample@stable.example.com"
+  name: "operator sample"
+  age: 30

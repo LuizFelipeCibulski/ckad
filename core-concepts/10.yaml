@@ -1,0 +1,3 @@
+#Get nginx pod's ip created in previous step, use a temp busybox image to wget its '/'
+k describe po web
+k run wget --image=busybox --command -- wget 10.0.0.27/

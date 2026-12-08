@@ -1,0 +1,4 @@
+#Check the rollout history and confirm that the replicas are OK
+kubectl rollout history deploy nginx
+kubectl get deploy nginx
+kubectl get po

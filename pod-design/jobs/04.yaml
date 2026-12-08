@@ -1,0 +1,2 @@
+#Follow the logs for the pod (you'll wait for 30 seconds)
+k logs echo-w45qk -f 

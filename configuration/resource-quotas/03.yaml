@@ -1,0 +1,17 @@
+#Create a pod with resource requests cpu=0.5, memory=1Gi and limits cpu=1, memory=2Gi in namespace one
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test02
+  namespace: one
+spec:
+  containers:
+  - name: test02
+    image: nginx
+    resources:
+      requests:
+        memory: "1Gi"
+        cpu: "0.5"
+      limits:
+        memory: "2Gi"
+        cpu: "1"

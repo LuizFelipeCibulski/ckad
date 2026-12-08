@@ -1,0 +1,5 @@
+#See its logs and delete it
+k get po 
+k logs my-job-X
+k delete cronjob my-job
+

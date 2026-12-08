@@ -1,0 +1,2 @@
+#Create a temp busybox pod and connect via wget to foo service. Verify that each time there's a different hostname returned. Delete deployment and services to cleanup the cluster
+k run tester --image=busybox --command -it --rm -- wget simpleapp.default.svc.cluster.local:6262

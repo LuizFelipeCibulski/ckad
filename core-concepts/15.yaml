@@ -1,0 +1,2 @@
+#Execute a simple shell on the nginx pod
+k exec -it nginx -- sh

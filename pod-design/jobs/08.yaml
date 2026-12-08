@@ -1,0 +1,22 @@
+#Create the same job, make it run 5 times, one after the other. Verify its status and delete it
+
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: busybox
+spec:
+  completions: 5
+  parallelism: 5
+  template:
+    metadata: {}
+    spec:
+      containers:
+      - command:
+        - sh
+        - -c
+        - echo hello;sleep 30;echo world
+        image: busybox
+        name: busybox
+        resources: {}
+      restartPolicy: Never
+status: {}
